@@ -7,7 +7,7 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 **Exercises**
 * [Week 1: Introduction](https://mhattingpete.github.io/02806_SocialDataAnalysis/week1/). Basic webpage with different experiments with D3 library.
 
-* [Week 2: Plotting simple data](https://mhattingpete.github.io/02806_SocialDataAnalysis/week2/). Loading of .csv files and other stuff.
+* [Week 2: Plotting simple data](https://mhattingpete.github.io/02806_SocialDataAnalysis/week2/). Loading of ´.csv´ files and other stuff.
 
 **Assignments**
 
