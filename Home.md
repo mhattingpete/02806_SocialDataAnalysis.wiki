@@ -1,0 +1,22 @@
+**Intro**
+
+Welcome to the wiki for the course [_Social data analysis and visualization_ (02806)](http://www.kurser.dtu.dk/2017-2018/02806.aspx?menulanguage=en-GB) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
+
+The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the first lecture to learn more.
+
+**Assignments**
+
+* Assignment 1 will be made available [**here**]().
+* Assignment 2 will be made available [**here**]().
+
+**Exercises**
+
+* [Week 2: Plotting simple data](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week2.ipynb). This week we start with lectures - learn something about data visualization (so we go beyond javascript). We also keep working with the book and generate our own first plots. You can also see the week's lecture here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week2.ipynb), but the videos won't display properly
+  - Reading 1: *Interactive Data Visualization, 2nd edition* Chapter 6.
+  - Reading 2: *Data Analysis with Open Source Tools*. Chapter 1 (you can get the text [here](https://www.dropbox.com/s/jbxxmj9xls3mdyn/DAOST_chapter1.pdf?dl=0)). 
+
+* [Week 1: Introduction](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week1.ipynb). This week is all about getting started. This year (unlike previous years), we start with visualization. We begin the lecture by introducing the point and methodology of the class. In the second part, we get started on learning how to use `D3.js`. D3 requires knowledge of javascript so we'll take it slow. But the good news is that D3/javascript is amazing and not that difficult once you wrap your head around it. You can also see the week's lecture here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week1.ipynb), but the videos won't display properly
+  - Reading: *Interactive Data Visualization, 2nd edition* Chapter 1-5.
+This class has been hand crafted for you by [Sune Lehmann](http://sunelehmann.com/) in Copenhagen. 
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
