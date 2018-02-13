@@ -9,7 +9,7 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 
 * [Week 2: Plotting simple data](https://mhattingpete.github.io/02806_SocialDataAnalysis/week2/). Loading of `.csv` files and other stuff.
 
-* [Week 3: Scales, Axes, and more](https://mhattingpete.github.io/02806_SocialDataAnalysis/week3/). 
+* [Week 3: Scales, Axes, and more](https://mhattingpete.github.io/02806_SocialDataAnalysis/week3/). Creating dynamic barplots and other plots. Also to the recreation of a website [Recreation of a webpage](https://mhattingpete.github.io/02806_SocialDataAnalysis/week3/iqnt.html)
 
 
 **Assignments**
