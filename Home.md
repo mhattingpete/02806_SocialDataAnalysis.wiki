@@ -11,6 +11,7 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 
 * [Week 3: Scales, Axes, and more](https://mhattingpete.github.io/02806_SocialDataAnalysis/week3/). Creating dynamic barplots and other plots. Also to the recreation of a website [Recreation of a webpage](https://mhattingpete.github.io/02806_SocialDataAnalysis/week3/iqnt.html)
 
+* [Week 4: Interactivity and Paths](https://mhattingpete.github.io/02806_SocialDataAnalysis/week4/). Creating dynamic scatter plots and adding linear fits to the plot.
 
 **Assignments**
 
