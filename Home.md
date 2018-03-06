@@ -13,7 +13,9 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 
 * [Week 4: Interactivity and Paths](https://mhattingpete.github.io/02806_SocialDataAnalysis/week04/). Creating dynamic scatter plots and adding linear fits to the plot.
 
+* [Week 5: Pie-chart, stacked bar-chart and force layouts](https://mhattingpete.github.io/02806_SocialDataAnalysis/week05/). Visualizations of crime-data for NYC with different layouts.
+
 **Assignments**
 
-* Assignment 1 will be made available [**here**]().
+* Assignment 1 will be made available [**here**](https://mhattingpete.github.io/02806_SocialDataAnalysis/assignment01/).
 * Assignment 2 will be made available [**here**]().
