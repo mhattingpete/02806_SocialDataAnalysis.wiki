@@ -15,6 +15,8 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 
 * [Week 5: Pie-chart, stacked bar-chart and force layouts](https://mhattingpete.github.io/02806_SocialDataAnalysis/week05/). Visualizations of crime-data for NYC with different layouts.
 
+* [Week 6: Interactive geojson map with adaptive histogram](https://mhattingpete.github.io/02806_SocialDataAnalysis/week06/). Visualizations of crime-data for NYC with Geojson with brush and adaptive histogram.
+
 **Assignments**
 
 * Assignment 1 is available [**here**](https://mhattingpete.github.io/02806_SocialDataAnalysis/assignment01/).
