@@ -17,6 +17,8 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 
 * [Week 6: Geojson map](https://mhattingpete.github.io/02806_SocialDataAnalysis/week06/). Visualizations of crime-data for NYC with Geojson. [Interactive geojson map with adaptive histogram](https://mhattingpete.github.io/02806_SocialDataAnalysis/week06/nyc_visualization.html) use the brush to create the adaptive histogram.
 
+* [Week 7: Interactive geojson map with timeline](https://mhattingpete.github.io/02806_SocialDataAnalysis/week07/). Visualizations of murder-data for NYC with Geojson and a timeline with brush selection to see the points during that period.
+
 **Assignments**
 
 * Assignment 1 is available [**here**](https://mhattingpete.github.io/02806_SocialDataAnalysis/assignment01/).
