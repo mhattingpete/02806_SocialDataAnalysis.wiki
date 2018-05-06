@@ -21,5 +21,5 @@ A link for each weeks exercises is shown below and will be updated as the weeks 
 
 **Assignments**
 
-* Assignment 1 is available [**here**](https://mhattingpete.github.io/02806_SocialDataAnalysis/assignment01/).
-* Assignment 2 will be made available [**here**]().
+* Assignment 1 is available [**here**](https://mhattingpete.github.io/02806_SocialDataAnalysis/Assignment01/).
+* Assignment 2 is available [**here**](https://mhattingpete.github.io/02806_SocialDataAnalysis/Assignment02/).
